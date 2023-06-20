@@ -3,7 +3,7 @@
 
 
 
-Quality control of fastq files:
+## Quality control of fastq files:
 cd $samples/rnaseqdata
 fastqc *.fastq.gz
 
@@ -17,7 +17,7 @@ Define environment variable named FADAPTER and RADAPTER
  paired end samples are named as: R1.fastq.gz and R2.fastq.gz
 -a -j: number of avaible cores -m:minimum length for reads to be kept after trimming.
 
-#Quality control after trimming
+## Quality control after trimming
 fastqc *.fastq.gz
 
 
@@ -33,7 +33,7 @@ cd $RNA_ALIGN_DIR
 To create indexed genome file;
 STAR --runThreadN 8 --runMode genomeGenerate --genomeDir {genomeIndexDir} --genomeFastaFiles {fasta file} --sjdbGTFfile {reference gtf file} --sjdbOverhang 149
 
-# Alignment of Trimmed Reads Using STAR:    
+##Alignment of Trimmed Reads Using STAR:    
       STAR \
     --runMode alignReads \
     --genomeDir ${genomeIndexDir} \
@@ -45,7 +45,7 @@ STAR --runThreadN 8 --runMode genomeGenerate --genomeDir {genomeIndexDir} --geno
     --outSAMunmapped Within KeepPairs \
     --readFilesCommand zcat 
 
-Quantifying read counts and assessing gene or feature expression levels based on genomic annotation
+## Quantifying read counts and assessing gene or feature expression levels based on genomic annotation
 
 featureCounts \
       -t exon \
