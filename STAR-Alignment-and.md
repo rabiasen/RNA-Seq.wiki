@@ -9,7 +9,8 @@ cd $RNA_ALIGN_DIR
 To create indexed genome file;
 STAR --runThreadN 8 --runMode genomeGenerate --genomeDir {genomeIndexDir} --genomeFastaFiles {fasta file} --sjdbGTFfile {reference gtf file} --sjdbOverhang 149
 
-#     STAR \
+# Alignment of Trimmed Reads Using STAR:    
+      STAR \
     --runMode alignReads \
     --genomeDir ${genomeIndexDir} \
     --runThreadN 8  \
