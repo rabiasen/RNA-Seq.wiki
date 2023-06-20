@@ -2,7 +2,7 @@ Quality control of fastq files:
 cd $samples/rnaseqdata
 fastqc *.fastq.gz
 
-#TRIMMING
+## TRIMMING
 export FADAPTER="...."
 export RADAPTER="...."
 cutadapt -a $FADAPTER -A $RADAPTER -o R1.fastq.gz -p R2.fastq.gz 1.fq.gz 2.fq.gz  -j 8 -m 32  
