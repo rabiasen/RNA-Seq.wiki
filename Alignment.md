@@ -1,6 +1,4 @@
-
-![image](https://github.com/rabiasen/RNA-Seq/assets/58332251/0b645d67-dcda-4047-97a8-3007fa3000ec)
-
+![image](https://github.com/rabiasen/RNA-Seq/assets/58332251/ac7f7dd7-d823-4e4a-bdbc-80acae6ee3f7)
 
 
 ## Quality control of fastq files:
