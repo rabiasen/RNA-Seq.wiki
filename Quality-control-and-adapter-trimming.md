@@ -1,3 +1,8 @@
+
+![image](https://github.com/rabiasen/RNA-Seq/assets/58332251/0b645d67-dcda-4047-97a8-3007fa3000ec)
+
+
+
 Quality control of fastq files:
 cd $samples/rnaseqdata
 fastqc *.fastq.gz
